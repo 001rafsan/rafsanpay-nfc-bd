@@ -1,0 +1,17 @@
+# Dependencies & Next.js build
+web-backend/node_modules/
+web-backend/.next/
+web-backend/out/
+web-backend/.env*.local
+
+# Android build intermediates (rafsanpay.apk at root is tracked!)
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.iml
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
